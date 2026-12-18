@@ -14,9 +14,6 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-import brakeImg from "@/assets/brake-work.jpg";
-import engineImg from "@/assets/engine-diagnostics.jpg";
-import heroImg from "@/assets/hero-garage.jpg";
 import { BookingForm } from "@/components/BookingForm";
 import {
   Accordion,
@@ -147,7 +144,7 @@ export function HomePage({ lang }: { lang: Lang }) {
         {/* Hero */}
         <section className="relative isolate overflow-hidden">
           <img
-            src={heroImg}
+            src="/images/hero-garage.jpg"
             alt={t.heroAlt}
             width={1792}
             height={1008}
@@ -233,7 +230,7 @@ export function HomePage({ lang }: { lang: Lang }) {
           <div className="mx-auto grid max-w-7xl gap-14 px-5 py-20 lg:grid-cols-[5fr_6fr] lg:gap-20 lg:px-8 lg:py-28">
             <div className="relative grid grid-cols-2 gap-4">
               <img
-                src={brakeImg}
+                src="/images/brake-work.jpg"
                 alt={t.brakeAlt}
                 width={1152}
                 height={1440}
@@ -241,7 +238,7 @@ export function HomePage({ lang }: { lang: Lang }) {
                 className="aspect-[4/5] w-full rounded-sm object-cover"
               />
               <img
-                src={engineImg}
+                src="/images/engine-diagnostics.jpg"
                 alt={t.engineAlt}
                 width={1152}
                 height={1440}
