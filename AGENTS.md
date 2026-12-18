@@ -45,3 +45,8 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## Project structure
+
+- Each language is its own route (`/` English, `/es` Spanish) rendering the shared `HomePage` with copy from `src/lib/content.ts`. Why: both versions stay crawlable and in sync.
+- Booking requests go through the `submitBooking` server function, which stores the row and then emails the owner. Why: no visitor ever reads or writes the table directly.
